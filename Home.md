@@ -1,2 +1,2 @@
 Welcome to the FilmHouse wiki!
-![页面](./document/functional-design/png/FileHouse.png) 
+![页面](https://github.com/TonyZhangshi81/FilmHouse/blob/main/document/functional-design/png/FileHouse.png) 
